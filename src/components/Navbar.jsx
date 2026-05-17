@@ -61,7 +61,7 @@ export default function Navbar() {
         transition={{ duration: 0.6, ease: 'easeOut' }}
       >
         <a href="#" className={styles.logo} onClick={e => handleNav(e, '#')}>
-          <img src="/Images/IMG-20260114-WA0094.jpg" alt="Vivekanand Vaidya" className={styles.logoImg} />
+          <img src="./Images/IMG-20260114-WA0094.jpg" alt="Vivekanand Vaidya" className={styles.logoImg} />
           Vivekanand<span> Vaidya</span>
         </a>
 

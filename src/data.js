@@ -150,7 +150,7 @@ export const projects = [
     tags: ['React', 'Vite', 'PDF.js', 'Frontend'],
     github: 'https://github.com/Vivek-Vaidya/pdf-playground',
     demo: '#',
-    image: '/Images/PDF Playground LOGO.png',
+    image: './Images/PDF Playground LOGO.png',
     accent: 'accent'
   },
   {
@@ -160,7 +160,7 @@ export const projects = [
     tags: ['Power BI', 'Alteryx', 'Data Engineering', 'Finance'],
     github: '#',
     demo: '#',
-    image: '/Images/FP&A Dashboards Logo.png',
+    image: './Images/FP&A Dashboards Logo.png',
     accent: 'teal'
   },
   {
@@ -170,7 +170,7 @@ export const projects = [
     tags: ['Python', 'Machine Learning', 'Data Science', 'Pandas'],
     github: '#',
     demo: '#',
-    image: '/Images/Bank Churn Predictor.png',
+    image: './Images/Bank Churn Predictor.png',
     accent: 'amber'
   }
 ]

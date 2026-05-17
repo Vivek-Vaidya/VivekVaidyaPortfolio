@@ -26,7 +26,7 @@ export default function Hero() {
         <motion.div className={styles.leftCol} {...fadeUp(0.05)}>
           <div className={styles.profilePicWrapper}>
             <div className={styles.picAccent} />
-            <img src="/Images/IMG-20260114-WA0094.jpg" alt="Vivek Vaidya" className={styles.profilePic} />
+            <img src="./Images/IMG-20260114-WA0094.jpg" alt="Vivek Vaidya" className={styles.profilePic} />
           </div>
         </motion.div>
 
@@ -102,7 +102,7 @@ export default function Hero() {
               <Github size={15} />
               GitHub
             </a>
-            <a href="/resume.pdf" download="Vivek_Vaidya_Resume.pdf" className={`${styles.btn} ${styles.btnOutline}`}>
+            <a href="./resume.pdf" download="Vivek_Vaidya_Resume.pdf" className={`${styles.btn} ${styles.btnOutline}`}>
               <FileText size={15} />
               Resume
             </a>
