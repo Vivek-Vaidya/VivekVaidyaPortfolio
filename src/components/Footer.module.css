@@ -1,0 +1,14 @@
+.footer {
+  padding: 2rem 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  font-family: var(--mono);
+  color: var(--muted2);
+  flex-wrap: wrap;
+}
+
+.sep { color: var(--border2); }
