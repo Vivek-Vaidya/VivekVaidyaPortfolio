@@ -43,9 +43,8 @@ export default function Skills() {
               >
                 <div className={styles.topRow}>
                   <div className={styles.iconBox}>
-                    <Icon size={19} />
+                    <Icon size={18} />
                   </div>
-                  <span className={styles.code}>SYS.0{i + 1}</span>
                 </div>
 
                 <h3 className={styles.category}>{s.category}</h3>

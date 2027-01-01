@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { Mail, Linkedin, Github, MapPin, Send, ArrowUpRight, Terminal } from 'lucide-react'
+import { Mail, Linkedin, Github, MapPin, Send, ArrowUpRight } from 'lucide-react'
 import { profile } from '../data.js'
 import SectionHeader from '../components/SectionHeader.jsx'
 import styles from './Contact.module.css'
@@ -88,15 +88,8 @@ export default function Contact() {
           >
             <div className={styles.terminal}>
               <div className={styles.terminalBar}>
-                <div className={styles.dots}>
-                  <span className={styles.dotRed} />
-                  <span className={styles.dotYellow} />
-                  <span className={styles.dotGreen} />
-                </div>
-                <span className={styles.termTitle}>
-                  <Terminal size={12} />
-                  whatsapp_uplink.sh
-                </span>
+                <span className={styles.formHeading}>Send a message</span>
+                <span className={styles.termTitle}>Opens WhatsApp directly</span>
               </div>
 
               <form onSubmit={handleSubmit} className={styles.form}>
@@ -140,7 +133,7 @@ export default function Contact() {
                 </div>
 
                 <button type="submit" className={styles.submitBtn}>
-                  <span>Transmit via WhatsApp</span>
+                  <span>Send via WhatsApp</span>
                   <Send size={15} />
                 </button>
               </form>

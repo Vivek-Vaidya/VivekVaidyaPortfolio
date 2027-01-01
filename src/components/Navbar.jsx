@@ -77,7 +77,6 @@ export default function Navbar() {
           <span className={styles.logoText}>
             Vivekanand<span className={styles.logoMuted}> Vaidya</span>
           </span>
-          <span className={styles.logoStatus} aria-hidden="true" />
         </a>
 
         <ul className={styles.links}>

@@ -36,7 +36,7 @@ export default function Projects() {
           whileInView="show"
           viewport={{ once: true, margin: '-80px' }}
         >
-          {projects.map((project, idx) => {
+          {projects.map((project) => {
             const theme = accentMap[project.accent] || accentMap.accent
             const hasGithub = project.github && project.github !== '#'
             const hasDemo = project.demo && project.demo !== '#'
@@ -54,7 +54,6 @@ export default function Projects() {
               >
                 <div className={styles.imageWrapper}>
                   <img src={project.image} alt={project.title} className={styles.image} />
-                  <span className={styles.moduleBadge}>MOD_0{idx + 1}</span>
                   {(hasGithub || hasDemo) && (
                     <div className={styles.overlay}>
                       <div className={styles.links}>
@@ -74,10 +73,7 @@ export default function Projects() {
                 </div>
 
                 <div className={styles.content}>
-                  <div className={styles.titleRow}>
-                    <h3 className={styles.title}>{project.title}</h3>
-                    <span className={styles.statusDot} title="Deployed module" />
-                  </div>
+                  <h3 className={styles.title}>{project.title}</h3>
                   <p className={styles.description}>{project.description}</p>
 
                   <div className={styles.tags}>

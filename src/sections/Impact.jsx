@@ -31,7 +31,6 @@ export default function Impact() {
               >
                 <div className={styles.cardTop}>
                   <span className={styles.unit}>{item.unit}</span>
-                  <span className={styles.kpiIdx}>KPI.0{i + 1}</span>
                 </div>
                 <div className={styles.metric}>{item.metric}</div>
                 <p className={styles.desc}>{item.description}</p>
@@ -52,7 +51,7 @@ export default function Impact() {
             <FileText size={20} />
           </div>
           <div>
-            <div className={styles.pubLabel}>PUBLISHED_RESEARCH.PDF</div>
+            <div className={styles.pubLabel}>Research Publication</div>
             <p className={styles.pubTitle}>{publication.title}</p>
             <p className={styles.pubDesc}>{publication.description}</p>
           </div>

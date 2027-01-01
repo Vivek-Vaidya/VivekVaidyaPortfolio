@@ -137,7 +137,7 @@
   background: var(--glass-strong);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  border: 1px solid var(--border2);
+  border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--card-shadow);
@@ -147,9 +147,17 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.85rem 1.25rem;
-  background: var(--bg3);
+  gap: 1rem;
+  padding: 1.05rem 1.85rem;
   border-bottom: 1px solid var(--border);
+}
+
+.formHeading {
+  font-family: var(--display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.01em;
 }
 
 .dots {
@@ -258,5 +266,6 @@
 
 @media (max-width: 768px) {
   .section { padding: 4.5rem 1.25rem; }
+  .terminalBar { padding: 0.95rem 1.35rem; flex-wrap: wrap; }
   .form { padding: 1.35rem; }
 }

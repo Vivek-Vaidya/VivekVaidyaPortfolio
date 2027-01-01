@@ -39,9 +39,9 @@
 }
 
 .card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-4px);
   border-color: var(--p-b);
-  box-shadow: var(--card-shadow), 0 0 28px var(--p-soft);
+  box-shadow: var(--card-shadow);
 }
 
 .card:hover::after {

@@ -26,22 +26,11 @@
   gap: 1.35rem;
   align-items: flex-start;
   transition: border-color 0.25s ease, box-shadow 0.25s ease;
-  position: relative;
-  overflow: hidden;
-}
-
-.card::before {
-  content: '';
-  position: absolute;
-  top: 0; left: 0; bottom: 0;
-  width: 3px;
-  background: var(--card-c);
-  opacity: 0.7;
 }
 
 .card:hover {
   border-color: var(--card-b);
-  box-shadow: var(--card-shadow), 0 0 26px var(--card-soft);
+  box-shadow: var(--card-shadow);
 }
 
 .iconBox {
