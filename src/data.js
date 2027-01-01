@@ -1,3 +1,7 @@
+import { formatYearsCompact, getTotalExperienceMonths } from './utils/dateUtils.js'
+
+export const annualHoursSaved = '4,500+'
+
 export const profile = {
   name: 'Vivekanand Vaidya',
   nameShort: 'Vivek',
@@ -11,11 +15,17 @@ export const profile = {
   summary: `Seasoned Business Intelligence & Data professional at the intersection of finance, data engineering, and technology. I build intelligent, automated solutions that actually move the needle — from large-scale ETL pipelines to interactive Power BI dashboards that put real-time insights in decision-makers' hands.`,
 }
 
-export const stats = [
-  { value: '3,000+', label: 'Manual hours saved through automation' },
-  { value: '1.7 yrs', label: 'Driving FP&A transformation at ADP' },
-  { value: '4+', label: 'Enterprise tools mastered & deployed' },
-]
+// Static stats template — ADP tenure is computed dynamically from `experience` at runtime
+export const getStats = (now = new Date()) => {
+  const adpRoles = experience.filter(job => job.company === 'ADP')
+  const adpMonths = getTotalExperienceMonths(adpRoles, now)
+
+  return [
+    { value: annualHoursSaved, label: 'Manual hours saved annually via automation' },
+    { value: formatYearsCompact(adpMonths), label: 'Driving FP&A transformation at ADP' },
+    { value: '4+', label: 'Enterprise tools mastered & deployed' },
+  ]
+}
 
 export const experience = [
   {
@@ -23,12 +33,12 @@ export const experience = [
     company: 'ADP',
     role: 'Financial Analyst',
     type: 'Full-time',
-    period: 'Feb 2025 – Present',
-    duration: '1 yr 4 mos',
+    startDate: '2025-02',
+    endDate: null, // null = Present
     location: 'Pune, India',
-    description: `Core member of ADP's FP&A Transformation Team, reimagining the organization's entire financial reporting landscape. Architected a fully automated end-to-end reporting pipeline that eliminated redundant manual effort — saving over 3,000 manual hours. Led cloud migration from on-premises infrastructure to a modern, scalable CI/CD-enabled ecosystem using Databricks, Jenkins, and Bitbucket. Partnered with finance, data engineering, and IT teams to ensure seamless adoption across the transformation roadmap.`,
+    description: `Core member of ADP's FP&A Transformation Team, reimagining the organization's entire financial reporting landscape. Architected a fully automated end-to-end reporting pipeline that eliminated redundant manual effort — saving ${annualHoursSaved} manual hours annually. Led cloud migration from on-premises infrastructure to a modern, scalable CI/CD-enabled ecosystem using Databricks, Jenkins, and Bitbucket. Partnered with finance, data engineering, and IT teams to ensure seamless adoption across the transformation roadmap.`,
     highlights: [
-      'Saved 3,000+ manual hours via automated reporting pipeline',
+      `Saved ${annualHoursSaved} manual hours annually via automated reporting pipeline`,
       'Built interactive Power BI dashboards for real-time financial insights',
       'Led cloud migration with Databricks, Jenkins & Bitbucket (CI/CD)',
       'Designed large-scale Alteryx ETL workflows for clean, analysis-ready data',
@@ -41,8 +51,8 @@ export const experience = [
     company: 'ADP',
     role: 'Global Finance Intern',
     type: 'Internship',
-    period: 'Oct 2024 – Feb 2025',
-    duration: '5 mos',
+    startDate: '2024-10',
+    endDate: '2025-02',
     location: 'Pune, India',
     description: `Documented PRECISE — an internal Microsoft Power Platform solution (Power BI, Power Automate, Power Apps) that transformed the Contract Price Increase process. The tool replaced a tedious, weeks-long manual workflow, significantly reducing processing time while recovering lost revenue by identifying clients consistently missed during manual reviews.`,
     highlights: [
@@ -58,8 +68,8 @@ export const experience = [
     company: 'Flourisense',
     role: 'Web Developer',
     type: 'Internship',
-    period: 'Jan 2024 – Jul 2024',
-    duration: '7 mos',
+    startDate: '2024-01',
+    endDate: '2024-07',
     location: 'Pune, India',
     description: 'Web Development Intern — contributing to frontend development and web projects during the final year of B.Tech.',
     highlights: ['Frontend development and web project contributions'],
@@ -103,9 +113,9 @@ export const skills = [
 
 export const impact = [
   {
-    metric: '3,000+',
-    unit: 'Hours',
-    description: 'Manual hours eliminated through an end-to-end automated reporting pipeline at ADP — the single biggest efficiency win of the FP&A transformation.',
+    metric: annualHoursSaved,
+    unit: 'Hrs / Year',
+    description: 'Manual hours eliminated annually through an end-to-end automated reporting pipeline at ADP — the single biggest efficiency win of the FP&A transformation.',
     accent: 'accent',
   },
   {

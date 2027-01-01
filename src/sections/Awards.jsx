@@ -1,39 +1,43 @@
 import { motion } from 'framer-motion'
+import { Trophy, Zap, Star, Lightbulb, Award } from 'lucide-react'
 import { awards } from '../data.js'
 import SectionHeader from '../components/SectionHeader.jsx'
 import styles from './Awards.module.css'
 
 const accentMap = {
-  accent: { color: 'var(--accent2)', border: 'rgba(124,106,247,0.2)', bg: 'rgba(124,106,247,0.05)' },
-  teal:   { color: 'var(--teal)',    border: 'rgba(45,212,191,0.2)',   bg: 'rgba(45,212,191,0.05)' },
-  amber:  { color: 'var(--amber)',   border: 'rgba(245,158,11,0.2)',   bg: 'rgba(245,158,11,0.05)' },
-  green:  { color: 'var(--green)',   border: 'rgba(55,178,77,0.2)',    bg: 'rgba(55,178,77,0.05)' },
+  accent: { color: 'var(--accent2)', border: 'var(--accent-border)', soft: 'var(--accent-soft)', icon: Trophy },
+  teal:   { color: 'var(--teal)',    border: 'rgba(16, 224, 196, 0.3)', soft: 'var(--teal-soft)', icon: Zap },
+  amber:  { color: 'var(--amber)',   border: 'rgba(251, 191, 36, 0.3)', soft: 'var(--amber-soft)', icon: Star },
+  green:  { color: 'var(--green)',   border: 'rgba(52, 211, 153, 0.3)', soft: 'var(--green-soft)', icon: Lightbulb },
 }
 
 export default function Awards() {
   return (
     <section id="awards" className={styles.section}>
       <div className={styles.inner}>
-        <SectionHeader label="Recognitions" title="Awards & Honors" />
+        <SectionHeader index="06" label="Recognitions" title="Awards & Honors" />
 
         <div className={styles.grid}>
           {awards.map((award, i) => {
             const a = accentMap[award.accent] || accentMap.accent
+            const Icon = a.icon || Award
             return (
               <motion.div
                 key={i}
                 className={styles.card}
-                style={{ '--c': a.color, '--b': a.border, '--bg': a.bg }}
-                initial={{ opacity: 0, scale: 0.94 }}
-                whileInView={{ opacity: 1, scale: 1 }}
+                style={{ '--card-c': a.color, '--card-b': a.border, '--card-soft': a.soft }}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-50px' }}
-                transition={{ duration: 0.5, delay: i * 0.1, ease: [0.22,1,0.36,1] }}
+                transition={{ duration: 0.5, delay: i * 0.08, ease: [0.22, 1, 0.36, 1] }}
                 whileHover={{ y: -4, transition: { duration: 0.2 } }}
               >
-                <div className={styles.iconBox}>{award.icon}</div>
-                <div>
-                  <h3 className={styles.title}>{award.title}</h3>
+                <div className={styles.iconBox}>
+                  <Icon size={22} />
+                </div>
+                <div className={styles.content}>
                   <p className={styles.category}>{award.category}</p>
+                  <h3 className={styles.title}>{award.title}</h3>
                   <p className={styles.desc}>{award.description}</p>
                 </div>
               </motion.div>

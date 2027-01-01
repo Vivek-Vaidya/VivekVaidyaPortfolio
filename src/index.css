@@ -5,49 +5,100 @@
 }
 
 :root {
-  --bg:        #0a0a0f;
-  --bg2:       #111118;
-  --bg3:       #16161f;
-  --bg4:       #1c1c27;
-  --border:    rgba(255,255,255,0.07);
-  --border2:   rgba(255,255,255,0.13);
-  --text:      #f0eff8;
-  --muted:     #8b8a9e;
-  --muted2:    #5e5d70;
-  --accent:    #7c6af7;
-  --accent2:   #a594ff;
-  --teal:      #2dd4bf;
-  --amber:     #f59e0b;
-  --green:     #4ade80;
+  /* Obsidian Telemetry — Dark Theme (default) */
+  --bg:            #04070e;
+  --bg2:           #080e1a;
+  --bg3:           #0d1526;
+  --bg4:           #132038;
+  --nav-bg:        rgba(4, 7, 14, 0.78);
+  --glass-bg:      rgba(13, 21, 38, 0.62);
+  --glass-strong:  rgba(13, 21, 38, 0.86);
+  --border:        rgba(148, 197, 255, 0.11);
+  --border2:       rgba(56, 189, 248, 0.28);
+  --text:          #eef6ff;
+  --muted:         #94a9c4;
+  --muted2:        #647a99;
 
-  --serif:  'DM Serif Display', Georgia, serif;
-  --sans:   'DM Sans', system-ui, sans-serif;
-  --mono:   'JetBrains Mono', monospace;
+  /* Signal palette */
+  --accent:        #00d4ff;
+  --accent2:       #67e8f9;
+  --indigo:        #6366f1;
+  --indigo2:       #818cf8;
+  --teal:          #10e0c4;
+  --amber:         #fbbf24;
+  --green:         #34d399;
 
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 14px;
-  --grid-line: rgba(255,255,255,0.018);
+  /* Tints & glows */
+  --accent-soft:   rgba(0, 212, 255, 0.1);
+  --accent-border: rgba(0, 212, 255, 0.28);
+  --indigo-soft:   rgba(99, 102, 241, 0.12);
+  --teal-soft:     rgba(16, 224, 196, 0.1);
+  --amber-soft:    rgba(251, 191, 36, 0.1);
+  --green-soft:    rgba(52, 211, 153, 0.1);
+  --glow-primary:  0 0 28px rgba(0, 212, 255, 0.22);
+  --glow-indigo:   0 0 36px rgba(99, 102, 241, 0.2);
+  --card-shadow:   0 12px 40px rgba(0, 0, 0, 0.42);
+  --btn-text:      #03101a;
+  --grid-line:     rgba(56, 189, 248, 0.055);
+  --dot-color:     rgba(56, 189, 248, 0.14);
+  --overlay-bg:    rgba(4, 7, 14, 0.72);
+  --grad-brand:    linear-gradient(135deg, #00d4ff 0%, #6366f1 100%);
+  --grad-text:     linear-gradient(120deg, #67e8f9 0%, #38bdf8 45%, #818cf8 100%);
+  --grad-line:     linear-gradient(90deg, transparent, var(--accent), var(--indigo2), transparent);
+
+  /* Typography */
+  --display:       'Space Grotesk', system-ui, sans-serif;
+  --serif:         'Space Grotesk', system-ui, sans-serif;
+  --sans:          'Inter', system-ui, -apple-system, sans-serif;
+  --mono:          'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --radius-sm:     8px;
+  --radius-md:     12px;
+  --radius-lg:     18px;
 }
 
 :root.light {
-  --bg:        #f4f5f8;
-  --bg2:       #ffffff;
-  --bg3:       #eaeaef;
-  --bg4:       #e0e0e6;
-  --border:    rgba(0,0,0,0.06);
-  --border2:   rgba(0,0,0,0.12);
-  --text:      #1a1a24;
-  --muted:     #5a5a72;
-  --muted2:    #8b8a9e;
-  --accent:    #6355d8;
-  --accent2:   #4939b5;
-  --teal:      #149d8c;
-  --amber:     #d97706;
-  --green:     #16a34a;
-  --grid-line: rgba(0,0,0,0.03);
-}
+  /* Arctic Lab — Light Theme */
+  --bg:            #f2f6fb;
+  --bg2:           #e8eff8;
+  --bg3:           #ffffff;
+  --bg4:           #dce7f5;
+  --nav-bg:        rgba(242, 246, 251, 0.84);
+  --glass-bg:      rgba(255, 255, 255, 0.78);
+  --glass-strong:  rgba(255, 255, 255, 0.94);
+  --border:        rgba(15, 23, 42, 0.1);
+  --border2:       rgba(2, 132, 199, 0.34);
+  --text:          #0a1324;
+  --muted:         #3e506b;
+  --muted2:        #64748b;
 
+  /* Accessible high-contrast signal palette */
+  --accent:        #0284c7;
+  --accent2:       #0369a1;
+  --indigo:        #4f46e5;
+  --indigo2:       #4338ca;
+  --teal:          #0d9488;
+  --amber:         #b45309;
+  --green:         #059669;
+
+  /* Tints & shadows */
+  --accent-soft:   rgba(2, 132, 199, 0.1);
+  --accent-border: rgba(2, 132, 199, 0.28);
+  --indigo-soft:   rgba(79, 70, 229, 0.1);
+  --teal-soft:     rgba(13, 148, 136, 0.1);
+  --amber-soft:    rgba(180, 83, 9, 0.1);
+  --green-soft:    rgba(5, 150, 105, 0.1);
+  --glow-primary:  0 10px 30px rgba(2, 132, 199, 0.18);
+  --glow-indigo:   0 10px 30px rgba(79, 70, 229, 0.14);
+  --card-shadow:   0 12px 32px rgba(15, 23, 42, 0.08);
+  --btn-text:      #ffffff;
+  --grid-line:     rgba(2, 132, 199, 0.075);
+  --dot-color:     rgba(2, 132, 199, 0.16);
+  --overlay-bg:    rgba(10, 19, 36, 0.64);
+  --grad-brand:    linear-gradient(135deg, #0284c7 0%, #4f46e5 100%);
+  --grad-text:     linear-gradient(120deg, #0284c7 0%, #2563eb 50%, #4f46e5 100%);
+  --grad-line:     linear-gradient(90deg, transparent, var(--accent), var(--indigo), transparent);
+}
 
 html {
   scroll-behavior: smooth;
@@ -58,20 +109,49 @@ body {
   background: var(--bg);
   color: var(--text);
   font-family: var(--sans);
-  line-height: 1.7;
+  line-height: 1.65;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Subtle global blueprint grid */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 64px 64px;
+  pointer-events: none;
+  z-index: 0;
+  mask-image: radial-gradient(ellipse at 50% 0%, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.18) 65%, transparent 100%);
+}
+
+#root {
+  position: relative;
+  z-index: 1;
 }
 
 a { color: inherit; text-decoration: none; }
 ul { list-style: none; }
 
-::selection {
-  background: rgba(124, 106, 247, 0.35);
+button, input, textarea {
+  font-family: inherit;
 }
 
-/* scrollbar */
-::-webkit-scrollbar { width: 6px; }
+::selection {
+  background: rgba(0, 212, 255, 0.28);
+  color: var(--text);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 7px; }
 ::-webkit-scrollbar-track { background: var(--bg2); }
-::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
+::-webkit-scrollbar-thumb {
+  background: var(--border2);
+  border-radius: 4px;
+}
 ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
